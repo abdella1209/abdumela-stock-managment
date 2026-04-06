@@ -1,0 +1,2 @@
+# abdumela-stock-managment
+Stock
